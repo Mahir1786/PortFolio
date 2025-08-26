@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahir's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header id="navbar">
+    <nav>
+      <h1>Mahir</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="intro">
+    <div class="profile-pic"><img src="Mypic.jpg" alt=""></div>
+    <h2>Hi, I'm Mahir</h2>
+    <p>Frontend Developer | Data Analyst | Graphic Designer</p>
+  </section>
+
+   <section class="about-section" id="about">
+    <div class="about-container hidden">
+      <div class="about-left">
+        <img src="1_8DDN_DRuSBlM74dVYUjR9Q.png" alt="My Picture">
+      </div>
+      <div class="about-right">
+        <h2>About Me</h2>
+        <p>
+          Hi, I'm Mahir. I'm a Computer Science student with a passion for front-end development, design, and problem-solving. I love turning ideas into interactive digital experiences.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <h2>What I do</h2>
+    <p>I am from Pakistan and currently living in Karachi. I am doing Bachelor's in Software Engineering. I am a UI/UX designer and currently working as a freelancer.</p>
+    <div class="skills-grid">
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"><span>HTML</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"><span>CSS</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"><span>JavaScript</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"><span>C</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"><span>MySQL</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"><span>Java</span></div>
+      <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"><span>Python</span></div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="work-list">
+      <div class="work">
+        <img src="2048.png" alt="2048 Game">
+        <div class="layer">
+          <h3>2048 Game</h3>
+          <p>This game is made in Java</p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="Movie ticket.png" alt="Movie Ticket System">
+        <div class="layer">
+          <h3>Movie Ticket System</h3>
+          <p>This system is made in Html, CSS and Javascript</p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="Phone Directory.png" alt="Phone Directory">
+        <div class="layer">
+          <h3>Phone Directory</h3>
+          <p>This website is made in Java</p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <p>If you have any questions or just want to say hello, feel free to contact me!</p>
+
+    <div class="contact-content">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <div><i class="fas fa-envelope"></i> your.email@example.com</div>
+        <div><i class="fas fa-phone-alt"></i> +92 300 1234567</div>
+        <div><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</div>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Mahir. All Rights Reserved.</p>
+  </footer>
+
+  <button class="dark-toggle" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
